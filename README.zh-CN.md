@@ -1,5 +1,7 @@
 # 澄镜 ClearLens `v1.0.0`
 
+> **开源旗舰主仓指引：** 底层电子数据取证、Velociraptor 离线采集包四重防残卷核销、PDF `/ObjStm` 增量修订深审、Chromium/Electron LevelDB 墓碑恢复、`RFC 3161` / `Ed25519` 证据链封存及 `11` 工具离线 `MCP` 能力统一收敛于核心旗舰开源库 [**`Ziqi/starshield-forensics`**](https://github.com/Ziqi/starshield-forensics)（`pip install starshield-forensics`）。本仓作为配套纯前端浏览器内存多币种对账与止付清册工具持续保留。
+
 **零后端跨境电汇欺诈（BEC）与反社工胁迫应急分诊工作台 —— 内置防御性外发敏感词阻断（Outbound DLP）、多币种内部换汇穿透剥离与双模 A4 紧急止付召回清册**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)

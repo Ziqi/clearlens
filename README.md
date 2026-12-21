@@ -1,5 +1,7 @@
 # ClearLens (澄镜) `v1.0.0`
 
+> **Flagship Forensics Engine:** Active binary forensics, Velociraptor offline collection ZIP 4-gate verification, PDF `/ObjStm` revision inspection, Chromium/Electron LevelDB carving, `RFC 3161` / `Ed25519` evidence sealing, and 11-tool offline `MCP` workflows are consolidated in our flagship open-source repository [**`Ziqi/starshield-forensics`**](https://github.com/Ziqi/starshield-forensics) (`pip install starshield-forensics`). ClearLens remains available as a companion browser-RAM BEC ledger & recall-schedule utility.
+
 **Zero-Backend Financial Fraud, Business Email Compromise (BEC) & Digital Coercion Triage Workbench — with Defensive Outbound DLP, Multi-Currency Exposure De-duplication & Dual-Mode A4 Recall Schedules**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
